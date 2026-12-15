@@ -4,7 +4,10 @@
     "title": "Scaling Adobe’s Service Delivery Foundation with a Cell-based Architecture",
     "organization": "Adobe",
     "summary": "Security, Compliance, Support and Cost Efficiency are cross-cutting concerns for both infrastructure and developer experience.",
-    "industries": ["Software", "Digital Media"],
+    "industries": [
+      "Software",
+      "Digital Media"
+    ],
     "tags": [
       "adobe",
       "ci-cd",
@@ -13,7 +16,12 @@
       "developer-platforms",
       "developer-experience"
     ],
-    "projects": ["Kubernetes", "Helm", "Argo", "Backstage"],
+    "projects": [
+      "Kubernetes",
+      "Helm",
+      "Argo",
+      "Backstage"
+    ],
     "sourceUrl": "https://github.com/cncf/architecture/tree/3ddf917facd0aea9694cc9c12c52e583fd2f86cb/content/en/architectures/adobe",
     "sourceCommit": "3ddf917facd0aea9694cc9c12c52e583fd2f86cb",
     "published": "2024-10-11",
@@ -32,7 +40,10 @@
     "title": "Enabling Allianz Direct's scaling through Platform Engineering",
     "organization": "Allianz Direct",
     "summary": "The PE team is internally organised in DDOs - Distributed DevOps, where each ddo owns a Domain. This setup follows the reverse Conway manoeuver where the reference architecture structure dictates the teams setup.",
-    "industries": ["Financial Services", "Insurance"],
+    "industries": [
+      "Financial Services",
+      "Insurance"
+    ],
     "tags": [
       "financial-services",
       "insurance",
@@ -40,7 +51,11 @@
       "public cloud",
       "aws"
     ],
-    "projects": ["Kubernetes", "Helm", "Argo"],
+    "projects": [
+      "Kubernetes",
+      "Helm",
+      "Argo"
+    ],
     "sourceUrl": "https://github.com/cncf/architecture/tree/3ddf917facd0aea9694cc9c12c52e583fd2f86cb/content/en/architectures/allianz",
     "sourceCommit": "3ddf917facd0aea9694cc9c12c52e583fd2f86cb",
     "published": "2024-10-28",
@@ -56,7 +71,9 @@
     "title": "Cloud Native AI Resource Management and Inference Service Governance with Kubernetes, HAMi and Higress at Bank of Ningbo",
     "organization": "Bank of Ningbo",
     "summary": "Bank of Ningbo, a regional city commercial bank, runs financial LLM inference across general-purpose GPUs and domestic accelerators on Kubernetes, with HAMi managing heterogeneous compute and Higress routing requests across models and clusters.",
-    "industries": ["Financial Services"],
+    "industries": [
+      "Financial Services"
+    ],
     "tags": [
       "ai",
       "llm inference",
@@ -68,7 +85,11 @@
       "private cloud",
       "platform engineering"
     ],
-    "projects": ["Kubernetes", "HAMi", "Higress"],
+    "projects": [
+      "Kubernetes",
+      "HAMi",
+      "Higress"
+    ],
     "sourceUrl": "https://github.com/cncf/tab/issues/141",
     "published": "2026-11-02",
     "updated": "2026-11-02",
@@ -82,7 +103,9 @@
     "title": "Scaling to Petabytes: Inside Capital One’s OpenTelemetry Architecture",
     "organization": "Capital One",
     "summary": "Capital One adopted OpenTelemetry as its enterprise observability framework, replacing legacy telemetry tooling with a single open standard for metrics, traces, and logs at petabyte scale.",
-    "industries": ["Financial Services"],
+    "industries": [
+      "Financial Services"
+    ],
     "tags": [
       "capital-one",
       "observability",
@@ -91,7 +114,11 @@
       "reliability",
       "financial-services"
     ],
-    "projects": ["OpenTelemetry", "Prometheus", "Kubernetes"],
+    "projects": [
+      "OpenTelemetry",
+      "Prometheus",
+      "Kubernetes"
+    ],
     "sourceUrl": "https://github.com/cncf/architecture/tree/8af07d62851bc770130a6f942ca7cf9ab20eb784/content/en/architectures/capital-one",
     "sourceCommit": "8af07d62851bc770130a6f942ca7cf9ab20eb784",
     "published": "2026-10-23",
@@ -109,8 +136,16 @@
     "title": "A Cloud Native Scientific Computing Platform for CERN NextGen AI",
     "organization": "CERN",
     "summary": "A pure cloud native based infrastructure can now successfully serve scientific computing workloads, with advanced scheduling features such as co-scheduling, fair sharing, among others.",
-    "industries": ["Research", "Public Sector"],
-    "tags": ["cloud native", "private cloud", "kubernetes", "switzerland"],
+    "industries": [
+      "Research",
+      "Public Sector"
+    ],
+    "tags": [
+      "cloud native",
+      "private cloud",
+      "kubernetes",
+      "switzerland"
+    ],
     "projects": [
       "Argo",
       "bootc",
@@ -141,7 +176,9 @@
     "title": "Unified Training and Inference on Kubernetes for Heterogeneous AI Compute at China Merchants Bank",
     "organization": "China Merchants Bank",
     "summary": "China Merchants Bank runs large-model training, LoRA fine-tuning, and online inference on one Kubernetes-based pool of nearly 10,000 heterogeneous accelerator cards, with separate operating policies for each workload type.",
-    "industries": ["Financial Services"],
+    "industries": [
+      "Financial Services"
+    ],
     "tags": [
       "ai",
       "machine learning",
@@ -153,7 +190,13 @@
       "autoscaling",
       "platform engineering"
     ],
-    "projects": ["Kubernetes", "KEDA", "Prometheus", "HAMi", "Fluid"],
+    "projects": [
+      "Kubernetes",
+      "KEDA",
+      "Prometheus",
+      "HAMi",
+      "Fluid"
+    ],
     "sourceUrl": "https://github.com/cncf/tab/issues/140",
     "published": "2026-10-28",
     "updated": "2026-10-28",
@@ -167,9 +210,18 @@
     "title": "Colopl's FESTIBATTLE Infrastructure Architecture: Dedicated Game Servers with Agones on Kubernetes",
     "organization": "Colopl Inc.",
     "summary": "At COLOPL, our API servers run on Google Kubernetes Engine (GKE) with Cloud Spanner as the backend database. While that combination is somewhat distinctive, the overall structure is not far from a typical web service.",
-    "industries": ["Gaming"],
-    "tags": ["agones", "gaming", "kubernetes"],
-    "projects": ["Kubernetes", "Agones"],
+    "industries": [
+      "Gaming"
+    ],
+    "tags": [
+      "agones",
+      "gaming",
+      "kubernetes"
+    ],
+    "projects": [
+      "Kubernetes",
+      "Agones"
+    ],
     "sourceUrl": "https://github.com/cncf/architecture/tree/3ddf917facd0aea9694cc9c12c52e583fd2f86cb/content/en/architectures/colopl",
     "sourceCommit": "3ddf917facd0aea9694cc9c12c52e583fd2f86cb",
     "published": "2026-07-28",
@@ -186,7 +238,9 @@
     "title": "From Afterthought to Practice: Flipkart’s Multi-Tenant Chaos Engineering Platform on LitmusChaos",
     "organization": "Flipkart Internet Pvt. Ltd.",
     "summary": "Flipkart is one of India’s leading digital commerce companies, running hundreds of tightly coupled microservices across Kubernetes and VM workloads that must withstand the traffic surges of Big Billion Days and other festive sales.",
-    "industries": ["Retail"],
+    "industries": [
+      "Retail"
+    ],
     "tags": [
       "Chaos engineering",
       "Resilience",
@@ -215,11 +269,39 @@
     ]
   },
   {
+    "id": "gameserverkings",
+    "title": "GameServerKings' Global Game-Hosting Network on Bare-Metal Kubernetes",
+    "organization": "GameServerKings",
+    "summary": "Global game-hosting network running VictoriaMetrics on bare-metal Kubernetes for DDoS mitigation and high-performance game server monitoring.",
+    "industries": [
+      "Game Hosting",
+      "Dedicated Server Hosting"
+    ],
+    "tags": [
+      "kubernetes",
+      "observability",
+      "bare-metal",
+      "time-series"
+    ],
+    "projects": [
+      "Kubernetes",
+      "VictoriaMetrics"
+    ],
+    "sourceUrl": "https://github.com/cncf/endusers/issues/2167",
+    "published": "2026-12-15",
+    "updated": "2026-12-15",
+    "assets": []
+  },
+  {
     "id": "sncf-onprem",
     "title": "A Private Cloud \"Kubernetes Service\" deployable anywhere.",
     "organization": "SNCF",
     "summary": "This reference architecture describes SNCF's second generation on-premise Kubernetes platform, built on a bare-metal, open source OpenStack infrastructure to provide container orchestration and scheduling at scale.",
-    "industries": ["Transport", "Software", "Cloud"],
+    "industries": [
+      "Transport",
+      "Software",
+      "Cloud"
+    ],
     "tags": [
       "cloud native",
       "private cloud",
@@ -254,7 +336,9 @@
     "title": "End-to-End Cloud Native Telco Platform Automation at Swisscom",
     "organization": "Swisscom (Switzerland) Ltd",
     "summary": "Swisscom has built a cloud native telco platform for the end-to-end automation of its 5G standalone core network and cross-domain resource orchestration.",
-    "industries": ["Telecommunication"],
+    "industries": [
+      "Telecommunication"
+    ],
     "tags": [
       "cloud native",
       "telco",
@@ -293,7 +377,11 @@
     "title": "A modern and sovereign Private Cloud «Kubernetes Service» for Swiss-based enterprises",
     "organization": "Swisscom (Switzerland) Ltd",
     "summary": "Our next generation Private Cloud Container as a Service offering «Kubernetes Service» for the B2B market addresses customer's need for scalable and highly available Kubernetes workload as a flexible and secure IT foundation.",
-    "industries": ["Telecommunication", "Software", "Cloud"],
+    "industries": [
+      "Telecommunication",
+      "Software",
+      "Cloud"
+    ],
     "tags": [
       "service-delivery",
       "cloud native",
@@ -331,7 +419,10 @@
     "title": "Shared Clusters, Separate Accounts: The New York Times's Multi-Tenant Developer Platform in the Public Cloud",
     "organization": "The New York Times",
     "summary": "The New York Times runs a multi-tenant developer platform on shared Kubernetes clusters in the public cloud, with cloud accounts per team, identity-based isolation, a versioned Helm chart as the contract and pre-scaling for breaking news.",
-    "industries": ["Digital Media", "Publishing"],
+    "industries": [
+      "Digital Media",
+      "Publishing"
+    ],
     "tags": [
       "kubernetes",
       "multi-tenancy",
@@ -373,7 +464,9 @@
     "title": "ZEISS Vision Care - Order Fulfillment",
     "organization": "ZEISS",
     "summary": "Our Business Enablement & IT team develops, designs, and operates the order fulfillment platform that underpins this process.",
-    "industries": ["Optics"],
+    "industries": [
+      "Optics"
+    ],
     "tags": [
       "public cloud",
       "mass-manufacturing",
@@ -381,7 +474,13 @@
       "microservices",
       "platform engineering"
     ],
-    "projects": ["Kubernetes", "Dapr", "KEDA", "OpenTelemetry", "Helm"],
+    "projects": [
+      "Kubernetes",
+      "Dapr",
+      "KEDA",
+      "OpenTelemetry",
+      "Helm"
+    ],
     "sourceUrl": "https://github.com/cncf/architecture/tree/3ddf917facd0aea9694cc9c12c52e583fd2f86cb/content/en/architectures/zeiss",
     "sourceCommit": "3ddf917facd0aea9694cc9c12c52e583fd2f86cb",
     "published": "2026-03-17",
