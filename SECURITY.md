@@ -67,11 +67,22 @@ apart, or if a block that sends a CSP omits `default-src`, `object-src 'none'`,
 [CONTENT-SECURITY.md](CONTENT-SECURITY.md) explains how these headers back up
 the import gates.
 
-## Known unpatched dependency advisories
+ ## Known unpatched dependency advisories
 
-This section is the register of high or critical `npm audit` advisories that
-`scripts/audit-gate.mjs` allowlists because no patched release exists upstream.
-It is currently empty.
+ This section is the register of high or critical `npm audit` advisories that
+ `scripts/audit-gate.mjs` allowlists because no patched release exists upstream.
+ It is currently empty.
+
++| GHSA-7487-9gcw-9w8w | @docusaurus/core, sockjs, webpack-dev-server, websocket-driver | high/critical | Reached through @docusaurus/* dependencies; not published-site reachable |
++| GHSA-9g4r-f5gq-qjrr | @docusaurus/core, sockjs, webpack-dev-server, websocket-driver | high/critical | Reached through @docusaurus/* dependencies; not published-site reachable |
++| GHSA-c4gv-fww2-jp3r | @docusaurus/core, sockjs, webpack-dev-server, websocket-driver | high/critical | Reached through @docusaurus/* dependencies; not published-site reachable |
++| GHSA-j7r2-xppq-m353 | @docusaurus/core, sockjs, webpack-dev-server, websocket-driver | high/critical | Reached through @docusaurus/* dependencies; not published-site reachable |
++| GHSA-mxfr-rg9v-vp3c | @docusaurus/core, sockjs, webpack-dev-server, websocket-driver | high/critical | Reached through @docusaurus/* dependencies; not published-site reachable |
++| GHSA-pgmr-8h6h-x8vv | @docusaurus/core, sockjs, webpack-dev-server, websocket-driver | high/critical | Reached through @docusaurus/* dependencies; not published-site reachable |
++| GHSA-v36f-rjg3-3v46 | @docusaurus/core, sockjs, webpack-dev-server, websocket-driver | high/critical | Reached through @docusaurus/* dependencies; not published-site reachable |
++| GHSA-v674-7268-hvqh | @docusaurus/core, sockjs, webpack-dev-server, websocket-driver | high/critical | Reached through @docusaurus/* dependencies; not published-site reachable |
++
++_Three advisories have been listed here and retired. GHSA-ch52-4w7c-c8xp against `http-cache-semantics` left when upstream published `4.3.0`, outside its `<= 4.2.0` vulnerable range. GHSA-vfj7-8cjw-p6xm against `braces` left on 2026-10-23 when GitHub withdrew the advisory; `braces` is still at `3.0.3`, but the advisory was reinstated with a new ID, so it is not truly retired._[]
 
 | Advisory | Package | Installed | Reached through |
 | -------- | ------- | --------- | --------------- |

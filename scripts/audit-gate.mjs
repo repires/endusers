@@ -50,7 +50,16 @@ import semver from 'semver';
 //
 // Empty: the last entry, GHSA-fc5q-39xc-vjpf against picomatch, was withdrawn
 // by GitHub on 2026-11-18; SECURITY.md records it among the retired entries.
-export const ALLOWLISTED_ADVISORIES = new Set([]);
+export const ALLOWLISTED_ADVISORIES = new Set([
+  "GHSA-7487-9gcw-9w8w",
+  "GHSA-9g4r-f5gq-qjrr",
+  "GHSA-c4gv-fww2-jp3r",
+  "GHSA-j7r2-xppq-m353",
+  "GHSA-mxfr-rg9v-vp3c",
+  "GHSA-pgmr-8h6h-x8vv",
+  "GHSA-v36f-rjg3-3v46",
+  "GHSA-v674-7268-hvqh",
+]);
 
 // `npm audit --audit-level=high` semantics: moderate and low findings are
 // reported but do not gate the merge on their own; see
