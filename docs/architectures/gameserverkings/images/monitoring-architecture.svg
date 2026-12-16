@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400" width="800" height="400" role="img" aria-labelledby="title desc">
+  <title id="title">GameServerKings monitoring architecture</title>
+  <desc id="desc">Fleet telemetry flows into VictoriaMetrics ingestion tier (vminsert), stored in vmstorage, queried via vmselect, all on bare-metal Kubernetes</desc>
+  <defs>
+    <linearGradient id="grad1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#326ce5;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#0db2e3;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="grad2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#10b981;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#34d399;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="grad3" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#f59e0b;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#fbbf24;stop-opacity:1" />
+    </linearGradient>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L0,6 L9,3 z" fill="#6b7280" />
+    </marker>
+  </defs>
+  <!-- Background -->
+  <rect x="0" y="0" width="800" height="400" fill="#fafafa" />
+  <!-- Title -->
+  <text x="400" y="30" text-anchor="middle" font-family="system-ui, sans-serif" font-size="18" font-weight="600" fill="#111827">GameServerKings Monitoring Architecture</text>
+  <!-- Fleet telemetry sources -->
+  <g transform="translate(50, 80)">
+    <rect x="0" y="0" width="180" height="80" rx="8" ry="8" fill="#e5e7eb" stroke="#9ca3af" stroke-width="2" />
+    <text x="90" y="30" text-anchor="middle" font-family="system-ui, sans-serif" font-size="14" font-weight="600" fill="#1f2937">Global DDoS</text>
+    <text x="90" y="50" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12" fill="#4b5563">Mitigation Fleet</text>
+    <text x="90" y="70" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" fill="#6b7280">1-sec telemetry</text>
+    <text x="90" y="85" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" fill="#6b7280">10k+ IPs</text>
+  </g>
+  <!-- Arrow from fleet to vminsert -->
+  <line x1="230" y1="120" x2="290" y2="120" stroke="#6b7280" stroke-width="2" marker-end="url(#arrow)" />
+  <!-- VictoriaMetrics cluster box -->
+  <g transform="translate(290, 60)">
+    <rect x="0" y="0" width="460" height="280" rx="12" ry="12" fill="#f3f4f6" stroke="#d1d5db" stroke-width="2" />
+    <text x="230" y="25" text-anchor="middle" font-family="system-ui, sans-serif" font-size="14" font-weight="600" fill="#1f2937">VictoriaMetrics on Bare-Metal Kubernetes</text>
+    <!-- vminsert -->
+    <g transform="translate(30, 50)">
+      <rect x="0" y="0" width="130" height="80" rx="8" ry="8" fill="url(#grad1)" stroke="#2563eb" stroke-width="2" />
+      <text x="65" y="25" text-anchor="middle" font-family="system-ui, sans-serif" font-size="13" font-weight="600" fill="white">vminsert</text>
+      <text x="65" y="45" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" fill="#dbeafe">Ingestion tier</text>
+      <text x="65" y="62" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10" fill="#bfdbfe">3 replicas</text>
+    </g>
+    <!-- Arrow vminsert to vmstorage -->
+    <line x1="160" y1="90" x2="190" y2="90" stroke="#6b7280" stroke-width="2" marker-end="url(#arrow)" />
+    <!-- vmstorage -->
+    <g transform="translate(190, 50)">
+      <rect x="0" y="0" width="130" height="80" rx="8" ry="8" fill="url(#grad2)" stroke="#059669" stroke-width="2" />
+      <text x="65" y="25" text-anchor="middle" font-family="system-ui, sans-serif" font-size="13" font-weight="600" fill="white">vmstorage</text>
+      <text x="65" y="45" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" fill="#d1fae5">Storage tier</text>
+      <text x="65" y="62" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10" fill="#a7f3d0">4 replicas</text>
+    </g>
+    <!-- Arrow vmstorage to vmselect -->
+    <line x1="320" y1="90" x2="350" y2="90" stroke="#6b7280" stroke-width="2" marker-end="url(#arrow)" />
+    <!-- vmselect -->
+    <g transform="translate(350, 50)">
+      <rect x="0" y="0" width="130" height="80" rx="8" ry="8" fill="url(#grad3)" stroke="#d97706" stroke-width="2" />
+      <text x="65" y="25" text-anchor="middle" font-family="system-ui, sans-serif" font-size="13" font-weight="600" fill="white">vmselect</text>
+      <text x="65" y="45" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" fill="#fef3c7">Query tier</text>
+      <text x="65" y="62" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10" fill="#fde68a">3 replicas</text>
+    </g>
+    <!-- Metrics summary box -->
+    <g transform="translate(30, 160)">
+      <rect x="0" y="0" width="400" height="100" rx="8" ry="8" fill="#e5e7eb" stroke="#9ca3af" stroke-width="1" />
+      <text x="200" y="20" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12" font-weight="600" fill="#1f2937">Deployment Snapshot</text>
+      <text x="100" y="42" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" fill="#374151">~570k samples/sec</text>
+      <text x="200" y="42" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" fill="#374151">15.4M active series</text>
+      <text x="300" y="42" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" fill="#374151">21 days retention</text>
+      <text x="100" y="62" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" fill="#374151">~1.42 TB disk</text>
+      <text x="200" y="62" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" fill="#374151">~1.33T total samples</text>
+      <text x="300" y="62" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" fill="#374151">4 storage / 3 ingest / 3 query</text>
+    </g>
+  </g>
+  <!-- Arrow from vmselect to operators -->
+  <line x1="750" y1="120" x2="750" y2="180" stroke="#6b7280" stroke-width="2" marker-end="url(#arrow)" />
+  <!-- Operators -->
+  <g transform="translate(620, 180)">
+    <rect x="0" y="0" width="260" height="80" rx="8" ry="8" fill="#e5e7eb" stroke="#9ca3af" stroke-width="2" />
+    <text x="130" y="25" text-anchor="middle" font-family="system-ui, sans-serif" font-size="13" font-weight="600" fill="#1f2937">Operators &amp; Dashboards</text>
+    <text x="130" y="48" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" fill="#4b5563">Query via vmselect</text>
+    <text x="130" y="65" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10" fill="#6b7280">Grafana, custom tooling</text>
+  </g>
+  <!-- Kubernetes label -->
+  <g transform="translate(320, 350)">
+    <rect x="0" y="0" width="160" height="30" rx="6" ry="6" fill="#326ce5" />
+    <text x="80" y="20" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12" font-weight="600" fill="white">☸ Bare-Metal Kubernetes</text>
+  </g>
+</svg>
